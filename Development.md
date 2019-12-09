@@ -20,6 +20,14 @@ $ flutter run
 $ flutter build apk --target-platform android-arm,android-arm64 --split-per-abi
 ```
 
+## Commit
+
+commit 信息的第一行的长度尽量不要超过 50 个字符，最多 65 个字符。
+
+commit 信息的格式遵循 [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)。
+
+可选的 type 包括：`fix`, `feat`, `docs`, `test`, `refactor`, `perf`, `style`, `build`, `ci`, `i18n`, `chore` 等。
+
 ## 发布
 
 在发布新版本前请确保前面的 commit 的 CI 检查已经通过。
